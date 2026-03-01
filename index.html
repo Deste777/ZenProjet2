@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+
+  <!-- <style>
+    body {
+      height: 100vh;
+      /* background-image: url("../Pictures/h4.jpg"); */
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .navbar,.btn {
+      background-color: #8825f9;
+
+    }
+
+    main {
+      backdrop-filter: blur(10px);
+      width: 40% !important;
+    }
+
+    @media (max-width:768px) {
+      main {
+        width: 100% !important;
+      }
+    }
+
+    .navbar-brand {
+      margin-left: 15px !important;
+    }
+    select:hover{
+      cursor: pointer;
+    }
+  </style> -->
+</head>
+ 
+<body class="d-flex justify-content-center align-items-center bg-secondary" style="height: 100vh;">
+  <main class="container p-4 rounded shadow-lg  w-50">
+    <section class="row">
+      <form class="col" action="Acceuil.html">
+        <div class="row d-flex flex-column g-3">
+          <h3 class="navbar rounded">
+            <a class=" navbar-brand fs-3 text-white" href="#"><span
+                class="bg-white p-1 text-black fw-bold rounded">MS</span>Hp</a>
+          </h3> 
+          <div class="col">
+            <label for="inputEmail4" class="form-label text-white ">Email</label>
+            <input type="email" class="form-control" id="inputEmail4" required>
+          </div>
+          <div class="col">
+            <label for="inputPassword4" class="form-label text-white">Password</label>
+            <input type="password" class="form-control" id="inputPassword4" required>
+          </div>
+
+          <div class="col">
+            <label for="inputState" class="form-label text-white">Rôle :</label>
+            <select id="inputState" class="form-select" required>
+              <option>Sélectionner..</option>
+              <option value="Administrateur" selected>Administrateur</option>
+              <option value="Infirmier">Infirmier</option>
+              <option value="Médécin">Médécin</option>
+            </select>
+          </div>
+          <div class="d-flex justify-content-end">
+            <button type="submit" class="btn border text-light" id="connexion">Connexion</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+<!-- <script>
+  var bouton = document.getElementById("connexion");
+  bouton.addEventListener("click", function(){
+    var slt = document.getElementById("inputState").value;
+    if(slt === "Administrateur"){
+    window.open('administrateur.html')
+    }
+    else if(slt === "Candidat"){
+      window.open('candidat.html')
+    }
+  })
+
+  
+</script> -->
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
